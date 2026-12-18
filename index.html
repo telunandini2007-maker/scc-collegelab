@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>College Laboratory Management System</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        🎓 College Labs
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#labs">Laboratories</a>
+        <a href="#equipment">Equipment</a>
+        <a href="#booking">Lab Booking</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+</header>
+
+
+<section id="home" class="hero">
+
+    <div>
+
+        <h1>College Laboratory Management System</h1>
+
+        <p>
+            Manage laboratories, equipment and student lab bookings easily.
+        </p>
+
+        <a href="#labs" class="btn">
+            Explore Laboratories
+        </a>
+
+    </div>
+
+</section>
+
+
+<section class="features">
+
+    <div>
+        <span>🔬</span>
+        <h3>Modern Labs</h3>
+        <p>Explore college laboratories.</p>
+    </div>
+
+    <div>
+        <span>💻</span>
+        <h3>Equipment</h3>
+        <p>View available laboratory equipment.</p>
+    </div>
+
+    <div>
+        <span>📅</span>
+        <h3>Booking</h3>
+        <p>Book laboratory sessions online.</p>
+    </div>
+
+    <div>
+        <span>👨‍🏫</span>
+        <h3>Faculty</h3>
+        <p>View lab in-charge information.</p>
+    </div>
+
+</section>
+
+
+<section id="labs">
+
+    <h2>Our Laboratories</h2>
+
+    <div class="lab-container">
+
+        <div class="lab-card">
+
+            <div class="icon">💻</div>
+
+            <h3>Computer Laboratory</h3>
+
+            <p>
+                Programming, web development and
+                software development laboratory.
+            </p>
+
+            <p><b>Capacity:</b> 60 Students</p>
+
+            <p><b>Lab In-charge:</b> Prof. Ravi Kumar</p>
+
+        </div>
+
+
+        <div class="lab-card">
+
+            <div class="icon">🧪</div>
+
+            <h3>Chemistry Laboratory</h3>
+
+            <p>
+                Practical chemistry experiments
+                and laboratory research.
+            </p>
+
+            <p><b>Capacity:</b> 40 Students</p>
+
+            <p><b>Lab In-charge:</b> Prof. Priya Sharma</p>
+
+        </div>
+
+
+        <div class="lab-card">
+
+            <div class="icon">⚡</div>
+
+            <h3>Electrical Laboratory</h3>
+
+            <p>
+                Electrical circuits, machines and
+                electronics experiments.
+            </p>
+
+            <p><b>Capacity:</b> 45 Students</p>
+
+            <p><b>Lab In-charge:</b> Prof. Arun Kumar</p>
+
+        </div>
+
+
+        <div class="lab-card">
+
+            <div class="icon">🔧</div>
+
+            <h3>Mechanical Laboratory</h3>
+
+            <p>
+                Manufacturing, machines and
+                mechanical engineering experiments.
+            </p>
+
+            <p><b>Capacity:</b> 50 Students</p>
+
+            <p><b>Lab In-charge:</b> Prof. Suresh Rao</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="equipment">
+
+    <h2>Laboratory Equipment</h2>
+
+    <table>
+
+        <tr>
+            <th>Equipment</th>
+            <th>Laboratory</th>
+            <th>Quantity</th>
+            <th>Status</th>
+        </tr>
+
+        <tr>
+            <td>Desktop Computers</td>
+            <td>Computer Lab</td>
+            <td>60</td>
+            <td>Available</td>
+        </tr>
+
+        <tr>
+            <td>Oscilloscope</td>
+            <td>Electrical Lab</td>
+            <td>10</td>
+            <td>Available</td>
+        </tr>
+
+        <tr>
+            <td>Microscope</td>
+            <td>Chemistry Lab</td>
+            <td>20</td>
+            <td>Available</td>
+        </tr>
+
+        <tr>
+            <td>Lathe Machine</td>
+            <td>Mechanical Lab</td>
+            <td>5</td>
+            <td>Available</td>
+        </tr>
+
+    </table>
+
+</section>
+
+
+<section id="booking">
+
+    <h2>📅 Lab Booking</h2>
+
+    <p>
+        Students can request a laboratory session.
+    </p>
+
+    <form onsubmit="bookLab(event)">
+
+        <input
+            type="text"
+            id="studentName"
+            placeholder="Student Name"
+            required
+        >
+
+        <input
+            type="text"
+            id="rollNumber"
+            placeholder="Roll Number"
+            required
+        >
+
+        <input
+            type="email"
+            id="email"
+            placeholder="Email"
+            required
+        >
+
+        <select id="labName" required>
+
+            <option value="">
+                Select Laboratory
+            </option>
+
+            <option>
+                Computer Laboratory
+            </option>
+
+            <option>
+                Chemistry Laboratory
+            </option>
+
+            <option>
+                Electrical Laboratory
+            </option>
+
+            <option>
+                Mechanical Laboratory
+            </option>
+
+        </select>
+
+        <input
+            type="date"
+            id="labDate"
+            required
+        >
+
+        <input
+            type="time"
+            id="labTime"
+            required
+        >
+
+        <button type="submit">
+            Book Laboratory
+        </button>
+
+    </form>
+
+</section>
+
+
+<section id="about">
+
+    <h2>About the Project</h2>
+
+    <p>
+        The College Laboratory Management System is a web-based
+        application designed to manage college laboratories,
+        equipment and student laboratory bookings.
+    </p>
+
+    <p>
+        The system helps students and faculty access laboratory
+        information and manage lab sessions efficiently.
+    </p>
+
+</section>
+
+
+<section id="contact">
+
+    <h2>Contact College</h2>
+
+    <p>📍 ABC Engineering College, India</p>
+
+    <p>📞 +91 9876543210</p>
+
+    <p>📧 college@example.com</p>
+
+</section>
+
+
+<footer>
+
+    <h3>🎓 College Laboratory Management System</h3>
+
+    <p>
+        Developed as a College Project
+    </p>
+
+    <p>
+        © 2026 College Labs
+    </p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
